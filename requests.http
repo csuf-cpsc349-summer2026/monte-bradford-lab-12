@@ -1,0 +1,25 @@
+GET https://api.tvmaze.com/search/shows?q=superman
+
+###
+
+@tmdbApiKey = [YOUR_TMDB_API_KEY]
+
+### This is a request to search for movies with the title "superman" in The Movie Database (TMDb) API, excluding adult content.
+
+GET https://api.themoviedb.org/3/search/movie?api_key={{tmdbApiKey}}&query=superman&include_adult=false
+
+### This is a request to retrieve the list of top-rated movies from The Movie Database (TMDb) API, including adult content.
+
+GET https://api.themoviedb.org/3/movie/top_rated?api_key={{tmdbApiKey}}&include_adult=true
+
+### This is a request to retrieve the list of popular movies from The Movie Database (TMDb) API, excluding adult content.
+
+GET https://api.themoviedb.org/3/movie/popular?api_key={{tmdbApiKey}}&include_adult=false
+
+### This is a request to retrieve the list of movie genres available in The Movie Database (TMDb) API.
+
+GET https://api.themoviedb.org/3/genre/movie/list?api_key={{tmdbApiKey}}
+
+### This is a request to discover movies released after January 1, 2010, sorted by popularity in descending order, excluding adult content, and retrieving the second page of results.
+
+GET https://api.themoviedb.org/3/discover/movie?api_key={{tmdbApiKey}}&primary_release_date.gte=2010-01-01&sort_by=popularity.desc&include_adult=false&page=2
